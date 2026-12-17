@@ -1,0 +1,1 @@
+Įdėk savo nuotraukas į šį aplanką. Tada pridėk jų kelius ir tekstus į script.js failo slides sąrašą.
